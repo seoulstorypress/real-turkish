@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track 11 · Grocery Run at Migros / BİM / A101</title>
+  <meta name="description" content="Grocery Run at Migros / BİM / A101 — The till at a neighborhood market (18 sec at 0.8×). Answer the bag question, pay by card and ask for the total." />
+  <style>
+    :root { --navy:#142033; --cream:#fbfaf6; --ink:#171c26; --muted:#5c6472; --line:#e4e0d5; --tint:#f4efe4; --accent:#A64324; --accent-soft:#f3d9cf; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; background:var(--cream); color:var(--ink); line-height:1.5; -webkit-text-size-adjust:100%; }
+
+    .wrap { max-width:600px; margin:0 auto; padding:18px 16px 48px; }
+    .back { display:inline-block; font-size:13px; font-weight:600; color:var(--accent); text-decoration:none; margin-bottom:12px; }
+    .hero { background:var(--navy); color:var(--cream); border-radius:18px; padding:22px 18px; }
+    .eyebrow { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#e0b7a6; font-weight:700; }
+    h1 { margin:6px 0 4px; font-size:22px; line-height:1.25; }
+    .sub { font-size:13px; color:#d2dceb; margin:0 0 16px; }
+    .speed-tabs { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px; }
+    .tab { border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#e5ecf6; border-radius:12px; padding:11px 10px; font-size:13px; font-weight:700; cursor:pointer; text-align:center; font-family:inherit; }
+    .tab.active { background:#fff; color:var(--navy); border-color:#fff; }
+    .tab span { display:block; font-size:11px; font-weight:500; opacity:0.8; margin-top:2px; }
+    .play-btn { width:100%; border:0; border-radius:14px; background:var(--accent); color:#fff; font-size:16px; font-weight:800; padding:15px 16px; cursor:pointer; margin-bottom:12px; display:flex; align-items:center; justify-content:center; gap:8px; font-family:inherit; }
+    .play-btn:active { opacity:0.9; }
+    audio { width:100%; height:40px; border-radius:10px; }
+    .section { margin-top:24px; }
+    .slabel { display:flex; align-items:center; gap:8px; font-size:11px; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; color:var(--navy); margin-bottom:10px; padding-top:16px; border-top:1px solid var(--line); }
+    .sq { width:9px; height:9px; background:var(--accent); display:inline-block; flex:none; }
+    .line { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:8px; }
+    .line.alt { background:var(--tint); }
+    .who { font-size:11px; font-weight:800; color:var(--accent); letter-spacing:0.04em; }
+    .tr { font-size:17px; font-weight:700; margin-top:2px; }
+    .hint { font-size:12px; color:#8a6a5c; margin-top:3px; }
+    .en { font-size:13px; color:var(--muted); margin-top:3px; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:13px; }
+    th, td { padding:9px 10px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); background:var(--tint); }
+    tr:last-child td { border-bottom:0; }
+    .heard { font-weight:800; color:var(--navy); }
+    .why { font-size:11px; color:var(--muted); }
+    ul.con { background:#fff; border:1px solid var(--line); border-radius:12px; margin:0; padding:10px 14px 10px 28px; font-size:14px; }
+    ul.con li { margin:6px 0; }
+    ul.con .conh { font-weight:800; color:var(--navy); }
+    ul.con .conw { font-size:11px; color:var(--muted); display:block; }
+    .navrow { display:flex; justify-content:space-between; gap:10px; margin-top:24px; }
+    .navrow a { flex:1; text-align:center; background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 8px; font-size:13px; font-weight:700; color:var(--navy); text-decoration:none; }
+    footer { margin-top:26px; text-align:center; font-size:12px; color:var(--muted); line-height:1.7; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← All Tracks</a>
+
+    <div class="hero">
+      <div class="eyebrow">Track 11 · A1 Spoken Turkish · p.97</div>
+      <h1>Grocery Run at Migros / BİM / A101</h1>
+      <p class="sub">Tap Play below. Starts in 0.8× slow learner speed by default.</p>
+
+      <div class="speed-tabs" role="tablist" aria-label="Playback speed">
+        <button id="btn-slow" class="tab active" type="button" onclick="selectSpeed('slow')">
+          0.8× Slow Audio
+          <span>Default · ≈ 18 sec</span>
+        </button>
+        <button id="btn-normal" class="tab" type="button" onclick="selectSpeed('normal')">
+          1.0× Natural Speed
+          <span>Real life · ≈ 15 sec</span>
+        </button>
+      </div>
+
+      <button id="play-cta" class="play-btn" type="button" onclick="togglePlay()">
+        ▶ Play Track 11 (0.8× Slow)
+      </button>
+
+      <audio id="player" controls preload="metadata" playsinline>
+        <source id="audio-src" src="./lesson11-slow-0.8x.mp3" type="audio/mpeg" />
+        Your browser does not support HTML5 audio.
+      </audio>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>The Story · Six Lines</div>
+      <div class="line">
+        <div class="who">Elif · cashier</div>
+        <div class="tr" lang="tr">Hoş geldiniz. <b>Poşet ister misiniz?</b></div>
+        <div class="hint">poşet → po-ŞET  ·  ister misiniz → is-TER mi-si-niz</div>
+        <div class="en">Welcome. Would you like a bag?</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Selin · shopper</div>
+        <div class="tr" lang="tr">Evet, bir tane büyük poşet alayım.</div>
+        <div class="hint">büyük → bü-YÜK  ·  poşet → po-ŞET</div>
+        <div class="en">Yes, one big bag please.</div>
+      </div>
+      <div class="line">
+        <div class="who">Elif · cashier</div>
+        <div class="tr" lang="tr"><b>Kart mı, nakit mi?</b></div>
+        <div class="hint">kart mı → kart mı  ·  nakit → na-KİT</div>
+        <div class="en">Card or cash?</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Selin · shopper</div>
+        <div class="tr" lang="tr"><b>Kartla alacağım.</b> Toplam ne kadar?</div>
+        <div class="hint">alacağım → a-la-CA-ğım  ·  toplam → top-LAM</div>
+        <div class="en">I&#x27;ll pay by card. What&#x27;s the total?</div>
+      </div>
+      <div class="line">
+        <div class="who">Elif · cashier</div>
+        <div class="tr" lang="tr">Üç yüz kırk lira. <b>Fişinizi ister misiniz?</b></div>
+        <div class="hint">üç yüz kırk → üç yüz kırk  ·  fişinizi → fi-şi-ni-zİ</div>
+        <div class="en">Three hundred and forty lira. Would you like your receipt?</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Selin · shopper</div>
+        <div class="tr" lang="tr">İsterim, sağ olun. <b>İyi günler!</b></div>
+        <div class="hint">isterim → is-te-RİM  ·  iyi günler → i-Yİ GÜN-ler</div>
+        <div class="en">Yes please. Good day!</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>Key Sound Shift</div>
+      <table><thead><tr><th>You See</th><th>You Say</th></tr></thead><tbody>
+        <tr><td>alacağım  ·  ne kadar</td><td class="heard" lang="tr">alıcam  ·  n&#x27;kadar</td></tr>
+      </tbody></table>
+      <p class="why" style="margin:6px 2px 0;">-acağım → -ıcam  ·  ne kadar → n&#x27;kadar</p>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>What You Actually Hear</div>
+      <table>
+        <thead><tr><th>Written</th><th>You Hear</th><th>Sound Rule</th></tr></thead>
+        <tbody>
+          <tr><td lang="tr">Kartla alacağım.</td><td class="heard" lang="tr">Kartla alıcam.</td><td>-acağım → -ıcam<span class="why"><br/>alacağım → alıcam</span></td></tr>
+          <tr><td lang="tr">Poşet ister misiniz?</td><td class="heard" lang="tr">Poşet ister misiniz?</td><td>ş = sh<span class="why"><br/>poşet sounds like “po-SHET”</span></td></tr>
+          <tr><td lang="tr">Toplam ne kadar?</td><td class="heard" lang="tr">Toplam n&#x27;kadar?</td><td>ne kadar → n&#x27;kadar<span class="why"><br/>the total question</span></td></tr>
+          <tr><td lang="tr">Üç yüz kırk lira.</td><td class="heard" lang="tr">Üç yüz kırk lira.</td><td>ü = rounded front<span class="why"><br/>üç sounds like “ooch” — lips rounded</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>Key Contractions · Line by Line</div>
+      <ul class="con">
+        <li><span class="conh" lang="tr">Kartla alacağım. → Kartla alıcam.</span><span class="conw">-acağım → -ıcam — alacağım → alıcam.</span></li>
+        <li><span class="conh" lang="tr">Poşet ister misiniz? → Poşet ister misiniz?</span><span class="conw">ş = sh — poşet → po-SHET.</span></li>
+        <li><span class="conh" lang="tr">Toplam ne kadar? → Toplam n&#x27;kadar?</span><span class="conw">n&#x27;kadar — ne kadar → n&#x27;kadar.</span></li>
+        <li><span class="conh" lang="tr">Üç yüz kırk lira. → Üç yüz kırk lira.</span><span class="conw">ü — ü is a rounded front vowel: üç → “ooch”.</span></li>
+        <li><span class="conh" lang="tr">Kart mı, nakit mi? → Kart mı, nakit mi?</span><span class="conw">mı … mi? — choice questions repeat the particle: mı … mi.</span></li>
+        <li><span class="conh" lang="tr">İyi günler! → İyi günler!</span><span class="conw">–ler / –lar — the plural makes a wish: günler = “may you have good days.”</span></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>What You’ll Hear Back</div>
+      <table><thead><tr><th>Reply</th><th>English</th></tr></thead><tbody>
+        <tr><td class="heard" lang="tr">Hoş geldiniz.</td><td>Welcome.</td></tr>
+        <tr><td class="heard" lang="tr">Poşet ister misiniz?</td><td>Would you like a bag?</td></tr>
+        <tr><td class="heard" lang="tr">Kart mı, nakit mi?</td><td>Card or cash?</td></tr>
+        <tr><td class="heard" lang="tr">Kart geçiyor, tabii.</td><td>Card works, of course.</td></tr>
+        <tr><td class="heard" lang="tr">Üç yüz kırk lira.</td><td>Three hundred and forty lira.</td></tr>
+        <tr><td class="heard" lang="tr">İyi günler!</td><td>Good day!</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="navrow">
+      <a href="../10/">← Track 10</a>
+      <a href="../12/">Track 12 →</a>
+    </div>
+    <footer>© Seoul Story Press · <em>Real Spoken Turkish for Adult Beginners</em> · G. W. Lee<br/>Lesson 11 · pp. 97–102 · <a class="back" style="margin:0" href="../">Audio Library</a></footer>
+  </div>
+
+  <script>
+    const player = document.getElementById('player');
+    const srcEl = document.getElementById('audio-src');
+    const btnSlow = document.getElementById('btn-slow');
+    const btnNormal = document.getElementById('btn-normal');
+    const cta = document.getElementById('play-cta');
+    let mode = 'slow';
+
+    function label() { return mode === 'slow' ? '0.8× Slow' : '1.0× Natural'; }
+    function updateCta() {
+      cta.textContent = player.paused ? '▶ Play Track 11 (' + label() + ')' : '❚❚ Pause (' + label() + ')';
+    }
+
+    function selectSpeed(next) {
+      const wasPlaying = !player.paused;
+      const t = player.currentTime || 0;
+      mode = next;
+      btnSlow.classList.toggle('active', next === 'slow');
+      btnNormal.classList.toggle('active', next === 'normal');
+      srcEl.src = next === 'slow' ? './lesson11-slow-0.8x.mp3' : './lesson11-normal.mp3';
+      player.load();
+      player.currentTime = t;
+      if (wasPlaying) player.play().catch(() => {});
+      updateCta();
+    }
+
+    function togglePlay() {
+      if (player.paused) { player.play().catch(() => {}); } else { player.pause(); }
+      updateCta();
+    }
+
+    player.addEventListener('play', updateCta);
+    player.addEventListener('pause', updateCta);
+    player.addEventListener('ended', updateCta);
+    updateCta();
+  </script>
+</body>
+</html>
