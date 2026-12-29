@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track 06 · Topping Up an İstanbulkart &amp; Taking the Metro / Marmaray</title>
+  <meta name="description" content="Topping Up an İstanbulkart &amp; Taking the Metro / Marmaray — The ticket office of a metro station (17 sec at 0.8×). Top up your card, ask about a transfer and find where to get off." />
+  <style>
+    :root { --navy:#142033; --cream:#fbfaf6; --ink:#171c26; --muted:#5c6472; --line:#e4e0d5; --tint:#f4efe4; --accent:#A64324; --accent-soft:#f3d9cf; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; background:var(--cream); color:var(--ink); line-height:1.5; -webkit-text-size-adjust:100%; }
+
+    .wrap { max-width:600px; margin:0 auto; padding:18px 16px 48px; }
+    .back { display:inline-block; font-size:13px; font-weight:600; color:var(--accent); text-decoration:none; margin-bottom:12px; }
+    .hero { background:var(--navy); color:var(--cream); border-radius:18px; padding:22px 18px; }
+    .eyebrow { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#e0b7a6; font-weight:700; }
+    h1 { margin:6px 0 4px; font-size:22px; line-height:1.25; }
+    .sub { font-size:13px; color:#d2dceb; margin:0 0 16px; }
+    .speed-tabs { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px; }
+    .tab { border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#e5ecf6; border-radius:12px; padding:11px 10px; font-size:13px; font-weight:700; cursor:pointer; text-align:center; font-family:inherit; }
+    .tab.active { background:#fff; color:var(--navy); border-color:#fff; }
+    .tab span { display:block; font-size:11px; font-weight:500; opacity:0.8; margin-top:2px; }
+    .play-btn { width:100%; border:0; border-radius:14px; background:var(--accent); color:#fff; font-size:16px; font-weight:800; padding:15px 16px; cursor:pointer; margin-bottom:12px; display:flex; align-items:center; justify-content:center; gap:8px; font-family:inherit; }
+    .play-btn:active { opacity:0.9; }
+    audio { width:100%; height:40px; border-radius:10px; }
+    .section { margin-top:24px; }
+    .slabel { display:flex; align-items:center; gap:8px; font-size:11px; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; color:var(--navy); margin-bottom:10px; padding-top:16px; border-top:1px solid var(--line); }
+    .sq { width:9px; height:9px; background:var(--accent); display:inline-block; flex:none; }
+    .line { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:8px; }
+    .line.alt { background:var(--tint); }
+    .who { font-size:11px; font-weight:800; color:var(--accent); letter-spacing:0.04em; }
+    .tr { font-size:17px; font-weight:700; margin-top:2px; }
+    .hint { font-size:12px; color:#8a6a5c; margin-top:3px; }
+    .en { font-size:13px; color:var(--muted); margin-top:3px; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:13px; }
+    th, td { padding:9px 10px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); background:var(--tint); }
+    tr:last-child td { border-bottom:0; }
+    .heard { font-weight:800; color:var(--navy); }
+    .why { font-size:11px; color:var(--muted); }
+    ul.con { background:#fff; border:1px solid var(--line); border-radius:12px; margin:0; padding:10px 14px 10px 28px; font-size:14px; }
+    ul.con li { margin:6px 0; }
+    ul.con .conh { font-weight:800; color:var(--navy); }
+    ul.con .conw { font-size:11px; color:var(--muted); display:block; }
+    .navrow { display:flex; justify-content:space-between; gap:10px; margin-top:24px; }
+    .navrow a { flex:1; text-align:center; background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 8px; font-size:13px; font-weight:700; color:var(--navy); text-decoration:none; }
+    footer { margin-top:26px; text-align:center; font-size:12px; color:var(--muted); line-height:1.7; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← All Tracks</a>
+
+    <div class="hero">
+      <div class="eyebrow">Track 06 · A1 Spoken Turkish · p.67</div>
+      <h1>Topping Up an İstanbulkart &amp; Taking the Metro / Marmaray</h1>
+      <p class="sub">Tap Play below. Starts in 0.8× slow learner speed by default.</p>
+
+      <div class="speed-tabs" role="tablist" aria-label="Playback speed">
+        <button id="btn-slow" class="tab active" type="button" onclick="selectSpeed('slow')">
+          0.8× Slow Audio
+          <span>Default · ≈ 17 sec</span>
+        </button>
+        <button id="btn-normal" class="tab" type="button" onclick="selectSpeed('normal')">
+          1.0× Natural Speed
+          <span>Real life · ≈ 13 sec</span>
+        </button>
+      </div>
+
+      <button id="play-cta" class="play-btn" type="button" onclick="togglePlay()">
+        ▶ Play Track 06 (0.8× Slow)
+      </button>
+
+      <audio id="player" controls preload="metadata" playsinline>
+        <source id="audio-src" src="./lesson06-slow-0.8x.mp3" type="audio/mpeg" />
+        Your browser does not support HTML5 audio.
+      </audio>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>The Story · Six Lines</div>
+      <div class="line">
+        <div class="who">Selin · commuter</div>
+        <div class="tr" lang="tr">Merhaba. <b>İstanbulkart yükleme</b> yapabilir miyim?</div>
+        <div class="hint">yükleme → yük-LE-me  ·  yapabilir miyim → ya-PA-bilir mi-YİM</div>
+        <div class="en">Hello. Can I top up an İstanbulkart here?</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Mehmet · ticket office</div>
+        <div class="tr" lang="tr">Tabii. <b>Kaç lira</b> yükleyeceksiniz?</div>
+        <div class="hint">kaç lira → kaç Lİ-ra  ·  yükleyeceksiniz → yük-li-Yİ-cek-si-niz</div>
+        <div class="en">Sure. How many lira will you load?</div>
+      </div>
+      <div class="line">
+        <div class="who">Selin · commuter</div>
+        <div class="tr" lang="tr">İki yüz lira. <b>Aktarma var mı</b> Marmaray&#x27;a?</div>
+        <div class="hint">aktarma → ak-TAR-ma  ·  Marmaray → MAR-ma-ray</div>
+        <div class="en">Two hundred lira. Is there a transfer to the Marmaray?</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Mehmet · ticket office</div>
+        <div class="tr" lang="tr">Var, Üsküdar&#x27;dan aktarma yaparsınız.</div>
+        <div class="hint">Üsküdar → ÜS-kü-dar  ·  yaparsınız → ya-PAR-sı-nız</div>
+        <div class="en">Yes — you transfer at Üsküdar.</div>
+      </div>
+      <div class="line">
+        <div class="who">Selin · commuter</div>
+        <div class="tr" lang="tr">Kadıköy&#x27;e gidiyorum. <b>Nerede ineceğim?</b></div>
+        <div class="hint">nerede ineceğim → NER-de in-CEM</div>
+        <div class="en">I&#x27;m going to Kadıköy. Where do I get off?</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Mehmet · ticket office</div>
+        <div class="tr" lang="tr">Ayrılık Çeşmesi&#x27;nde inin. <b>İyi yolculuklar!</b></div>
+        <div class="hint">Ayrılık Çeşmesi → ay-rı-LIK çeş-me-Sİ  ·  iyi yolculuklar → i-Yİ yol-cu-luk-LAR</div>
+        <div class="en">Get off at Ayrılık Çeşmesi. Have a good trip!</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>Key Sound Shift</div>
+      <table><thead><tr><th>You See</th><th>You Say</th></tr></thead><tbody>
+        <tr><td>gidiyorum  ·  ineceğim</td><td class="heard" lang="tr">gidiyom  ·  incem</td></tr>
+      </tbody></table>
+      <p class="why" style="margin:6px 2px 0;">-yor → -yo  ·  -eceğim → -cem</p>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>What You Actually Hear</div>
+      <table>
+        <thead><tr><th>Written</th><th>You Hear</th><th>Sound Rule</th></tr></thead>
+        <tbody>
+          <tr><td lang="tr">Kadıköy&#x27;e gidiyorum.</td><td class="heard" lang="tr">Kadıköy&#x27;e gidiyom.</td><td>-yor → -yo<span class="why"><br/>the final r of -yor is dropped</span></td></tr>
+          <tr><td lang="tr">Nerede ineceğim?</td><td class="heard" lang="tr">Nerde incem?</td><td>-eceğim → -cem<span class="why"><br/>nerede → nerde · ineceğim → incem</span></td></tr>
+          <tr><td lang="tr">Kaç lira yükleyeceksiniz?</td><td class="heard" lang="tr">Kaç lira yükliyceksiniz?</td><td>-ecek → -icek<span class="why"><br/>yükleyeceksiniz → yükliyceksiniz</span></td></tr>
+          <tr><td lang="tr">Aktarma var mı?</td><td class="heard" lang="tr">Aktarma var mı?</td><td>aktarma = transfer<span class="why"><br/>free transfer inside two hours with İstanbulkart</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>Key Contractions · Line by Line</div>
+      <ul class="con">
+        <li><span class="conh" lang="tr">Kadıköy&#x27;e gidiyorum. → Kadıköy&#x27;e gidiyom.</span><span class="conw">-yor → -yo — The final r of -yor drops: gidiyorum → gidiyom.</span></li>
+        <li><span class="conh" lang="tr">Nerede ineceğim? → Nerde incem?</span><span class="conw">-eceğim → -cem — nerede → nerde; ineceğim → incem.</span></li>
+        <li><span class="conh" lang="tr">Kaç lira yükleyeceksiniz? → Kaç lira yükliyceksiniz?</span><span class="conw">-ecek → -icek — -ecek / -acak are said -icek / -icak.</span></li>
+        <li><span class="conh" lang="tr">Aktarma var mı? → Aktarma var mı?</span><span class="conw">var mı — var mı = “is there?” — the workhorse question.</span></li>
+        <li><span class="conh" lang="tr">İstanbulkart → is-TAN-bul-kart</span><span class="conw">stress — The stress sits in the middle: is-TAN-bul-kart.</span></li>
+        <li><span class="conh" lang="tr">Hoşça kalın → İyi yolculuklar!</span><span class="conw">fixed phrase — Use the wish that fits the moment: iyi yolculuklar on a journey.</span></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>What You’ll Hear Back</div>
+      <table><thead><tr><th>Reply</th><th>English</th></tr></thead><tbody>
+        <tr><td class="heard" lang="tr">Tabii, kaç lira?</td><td>Sure, how much?</td></tr>
+        <tr><td class="heard" lang="tr">Kaç lira yükleyeceksiniz?</td><td>How much will you load?</td></tr>
+        <tr><td class="heard" lang="tr">Aktarma var.</td><td>There is a transfer.</td></tr>
+        <tr><td class="heard" lang="tr">Üsküdar&#x27;dan aktarma yaparsınız.</td><td>You transfer at Üsküdar.</td></tr>
+        <tr><td class="heard" lang="tr">Ayrılık Çeşmesi&#x27;nde inin.</td><td>Get off at Ayrılık Çeşmesi.</td></tr>
+        <tr><td class="heard" lang="tr">İyi yolculuklar!</td><td>Have a good trip!</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="navrow">
+      <a href="../05/">← Track 05</a>
+      <a href="../07/">Track 07 →</a>
+    </div>
+    <footer>© Seoul Story Press · <em>Real Spoken Turkish for Adult Beginners</em> · G. W. Lee<br/>Lesson 06 · pp. 67–72 · <a class="back" style="margin:0" href="../">Audio Library</a></footer>
+  </div>
+
+  <script>
+    const player = document.getElementById('player');
+    const srcEl = document.getElementById('audio-src');
+    const btnSlow = document.getElementById('btn-slow');
+    const btnNormal = document.getElementById('btn-normal');
+    const cta = document.getElementById('play-cta');
+    let mode = 'slow';
+
+    function label() { return mode === 'slow' ? '0.8× Slow' : '1.0× Natural'; }
+    function updateCta() {
+      cta.textContent = player.paused ? '▶ Play Track 06 (' + label() + ')' : '❚❚ Pause (' + label() + ')';
+    }
+
+    function selectSpeed(next) {
+      const wasPlaying = !player.paused;
+      const t = player.currentTime || 0;
+      mode = next;
+      btnSlow.classList.toggle('active', next === 'slow');
+      btnNormal.classList.toggle('active', next === 'normal');
+      srcEl.src = next === 'slow' ? './lesson06-slow-0.8x.mp3' : './lesson06-normal.mp3';
+      player.load();
+      player.currentTime = t;
+      if (wasPlaying) player.play().catch(() => {});
+      updateCta();
+    }
+
+    function togglePlay() {
+      if (player.paused) { player.play().catch(() => {}); } else { player.pause(); }
+      updateCta();
+    }
+
+    player.addEventListener('play', updateCta);
+    player.addEventListener('pause', updateCta);
+    player.addEventListener('ended', updateCta);
+    updateCta();
+  </script>
+</body>
+</html>
