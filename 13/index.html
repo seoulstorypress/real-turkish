@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Track 13 · Picking Up a Package / Kargo at the Door</title>
+  <meta name="description" content="Picking Up a Package / Kargo at the Door — The doorbell rings with a box (16 sec at 0.8×). Talk to the courier, say where to leave it and thank him properly." />
+  <style>
+    :root { --navy:#142033; --cream:#fbfaf6; --ink:#171c26; --muted:#5c6472; --line:#e4e0d5; --tint:#f4efe4; --accent:#A64324; --accent-soft:#f3d9cf; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif; background:var(--cream); color:var(--ink); line-height:1.5; -webkit-text-size-adjust:100%; }
+
+    .wrap { max-width:600px; margin:0 auto; padding:18px 16px 48px; }
+    .back { display:inline-block; font-size:13px; font-weight:600; color:var(--accent); text-decoration:none; margin-bottom:12px; }
+    .hero { background:var(--navy); color:var(--cream); border-radius:18px; padding:22px 18px; }
+    .eyebrow { font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:#e0b7a6; font-weight:700; }
+    h1 { margin:6px 0 4px; font-size:22px; line-height:1.25; }
+    .sub { font-size:13px; color:#d2dceb; margin:0 0 16px; }
+    .speed-tabs { display:grid; grid-template-columns:1fr 1fr; gap:8px; margin-bottom:12px; }
+    .tab { border:1px solid rgba(255,255,255,0.22); background:rgba(255,255,255,0.08); color:#e5ecf6; border-radius:12px; padding:11px 10px; font-size:13px; font-weight:700; cursor:pointer; text-align:center; font-family:inherit; }
+    .tab.active { background:#fff; color:var(--navy); border-color:#fff; }
+    .tab span { display:block; font-size:11px; font-weight:500; opacity:0.8; margin-top:2px; }
+    .play-btn { width:100%; border:0; border-radius:14px; background:var(--accent); color:#fff; font-size:16px; font-weight:800; padding:15px 16px; cursor:pointer; margin-bottom:12px; display:flex; align-items:center; justify-content:center; gap:8px; font-family:inherit; }
+    .play-btn:active { opacity:0.9; }
+    audio { width:100%; height:40px; border-radius:10px; }
+    .section { margin-top:24px; }
+    .slabel { display:flex; align-items:center; gap:8px; font-size:11px; font-weight:800; letter-spacing:0.12em; text-transform:uppercase; color:var(--navy); margin-bottom:10px; padding-top:16px; border-top:1px solid var(--line); }
+    .sq { width:9px; height:9px; background:var(--accent); display:inline-block; flex:none; }
+    .line { background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:8px; }
+    .line.alt { background:var(--tint); }
+    .who { font-size:11px; font-weight:800; color:var(--accent); letter-spacing:0.04em; }
+    .tr { font-size:17px; font-weight:700; margin-top:2px; }
+    .hint { font-size:12px; color:#8a6a5c; margin-top:3px; }
+    .en { font-size:13px; color:var(--muted); margin-top:3px; }
+    table { width:100%; border-collapse:collapse; background:#fff; border:1px solid var(--line); border-radius:12px; overflow:hidden; font-size:13px; }
+    th, td { padding:9px 10px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--muted); background:var(--tint); }
+    tr:last-child td { border-bottom:0; }
+    .heard { font-weight:800; color:var(--navy); }
+    .why { font-size:11px; color:var(--muted); }
+    ul.con { background:#fff; border:1px solid var(--line); border-radius:12px; margin:0; padding:10px 14px 10px 28px; font-size:14px; }
+    ul.con li { margin:6px 0; }
+    ul.con .conh { font-weight:800; color:var(--navy); }
+    ul.con .conw { font-size:11px; color:var(--muted); display:block; }
+    .navrow { display:flex; justify-content:space-between; gap:10px; margin-top:24px; }
+    .navrow a { flex:1; text-align:center; background:#fff; border:1px solid var(--line); border-radius:12px; padding:12px 8px; font-size:13px; font-weight:700; color:var(--navy); text-decoration:none; }
+    footer { margin-top:26px; text-align:center; font-size:12px; color:var(--muted); line-height:1.7; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <a class="back" href="../">← All Tracks</a>
+
+    <div class="hero">
+      <div class="eyebrow">Track 13 · A1 Spoken Turkish · p.109</div>
+      <h1>Picking Up a Package / Kargo at the Door</h1>
+      <p class="sub">Tap Play below. Starts in 0.8× slow learner speed by default.</p>
+
+      <div class="speed-tabs" role="tablist" aria-label="Playback speed">
+        <button id="btn-slow" class="tab active" type="button" onclick="selectSpeed('slow')">
+          0.8× Slow Audio
+          <span>Default · ≈ 16 sec</span>
+        </button>
+        <button id="btn-normal" class="tab" type="button" onclick="selectSpeed('normal')">
+          1.0× Natural Speed
+          <span>Real life · ≈ 13 sec</span>
+        </button>
+      </div>
+
+      <button id="play-cta" class="play-btn" type="button" onclick="togglePlay()">
+        ▶ Play Track 13 (0.8× Slow)
+      </button>
+
+      <audio id="player" controls preload="metadata" playsinline>
+        <source id="audio-src" src="./lesson13-slow-0.8x.mp3" type="audio/mpeg" />
+        Your browser does not support HTML5 audio.
+      </audio>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>The Story · Six Lines</div>
+      <div class="line">
+        <div class="who">Burak · courier</div>
+        <div class="tr" lang="tr">Merhaba, <b>kargonuz geldi.</b> Evde misiniz?</div>
+        <div class="hint">kargonuz → kar-go-NUZ  ·  evde → ev-DE</div>
+        <div class="en">Hello, your parcel has arrived. Are you home?</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Selin · recipient</div>
+        <div class="tr" lang="tr">Evet, evdeyim. <b>Şimdi geliyorum.</b></div>
+        <div class="hint">evdeyim → ev-de-YİM  ·  geliyorum → ge-li-YO-rum</div>
+        <div class="en">Yes, I&#x27;m home. Coming now.</div>
+      </div>
+      <div class="line">
+        <div class="who">Burak · courier</div>
+        <div class="tr" lang="tr">Ben kapıdayım. <b>Kapıya bırakayım mı?</b></div>
+        <div class="hint">kapıya → ka-pı-YA  ·  bırakayım → bı-ra-KA-yım</div>
+        <div class="en">I&#x27;m at the door. Shall I leave it at the door?</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Selin · recipient</div>
+        <div class="tr" lang="tr">Bırakabilirsiniz. <b>Bir şey imzalamam</b> gerekiyor mu?</div>
+        <div class="hint">imzalamam → im-za-la-MAM  ·  gerekiyor → ge-re-Kİ-yor</div>
+        <div class="en">You can leave it. Do I need to sign anything?</div>
+      </div>
+      <div class="line">
+        <div class="who">Burak · courier</div>
+        <div class="tr" lang="tr">Yok, gerekmiyor. <b>Kolay gelsin!</b></div>
+        <div class="hint">gerekmiyor → ge-rek-Mİ-yo  ·  kolay gelsin → ko-LAY gel-SEEN</div>
+        <div class="en">No, not needed. Have an easy shift!</div>
+      </div>
+      <div class="line alt">
+        <div class="who">Selin · recipient</div>
+        <div class="tr" lang="tr"><b>Elinize sağlık</b>, iyi günler!</div>
+        <div class="hint">elinize sağlık → e-li-ni-ze sağ-LIK</div>
+        <div class="en">Thanks for your hands&#x27; work — good day!</div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>Key Sound Shift</div>
+      <table><thead><tr><th>You See</th><th>You Say</th></tr></thead><tbody>
+        <tr><td>geliyorum  ·  gerekiyor</td><td class="heard" lang="tr">geliyom  ·  gerekiyo</td></tr>
+      </tbody></table>
+      <p class="why" style="margin:6px 2px 0;">-yor → -yo  ·  bir → bi</p>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>What You Actually Hear</div>
+      <table>
+        <thead><tr><th>Written</th><th>You Hear</th><th>Sound Rule</th></tr></thead>
+        <tbody>
+          <tr><td lang="tr">Şimdi geliyorum.</td><td class="heard" lang="tr">Şimdi geliyom.</td><td>-yor → -yo<span class="why"><br/>geliyorum → geliyom</span></td></tr>
+          <tr><td lang="tr">Kapıya bırakayım mı?</td><td class="heard" lang="tr">Kapıya bırakayım mı?</td><td>-ayım mı = shall I<span class="why"><br/>the offer question: “shall I leave it?”</span></td></tr>
+          <tr><td lang="tr">Bir şey imzalamam gerekiyor mu?</td><td class="heard" lang="tr">Bi şey imzalamam gerekiyor mu?</td><td>bir → bi<span class="why"><br/>bir şey → bi şey</span></td></tr>
+          <tr><td lang="tr">Evde misiniz?</td><td class="heard" lang="tr">Evde misiniz?</td><td>evde = at home<span class="why"><br/>evdeyim = I&#x27;m at home</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>Key Contractions · Line by Line</div>
+      <ul class="con">
+        <li><span class="conh" lang="tr">Şimdi geliyorum. → Şimdi geliyom.</span><span class="conw">-yor → -yo — geliyorum → geliyom.</span></li>
+        <li><span class="conh" lang="tr">Kapıya bırakayım mı? → Kapıya bırakayım mı?</span><span class="conw">bırakayım mı — -ayım mı = “shall I…?”</span></li>
+        <li><span class="conh" lang="tr">Bir şey imzalamam gerekiyor mu? → Bi şey imzalamam gerekiyor mu?</span><span class="conw">bir → bi — bir → bi before a consonant.</span></li>
+        <li><span class="conh" lang="tr">gerekiyor mu? → gerekiyo mu?</span><span class="conw">gerekiyor — gerekiyor → gerekiyo.</span></li>
+        <li><span class="conh" lang="tr">Kargonuz geldi. → Kargonuz geldi.</span><span class="conw">kargo — kargo = cargo → parcel; kargonuz = your parcel.</span></li>
+        <li><span class="conh" lang="tr">Kolay gelsin! → Elinize sağlık!</span><span class="conw">fixed phrase — to the person who did the work: elinize sağlık.</span></li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <div class="slabel"><span class="sq"></span>What You’ll Hear Back</div>
+      <table><thead><tr><th>Reply</th><th>English</th></tr></thead><tbody>
+        <tr><td class="heard" lang="tr">Kargonuz geldi.</td><td>Your parcel has arrived.</td></tr>
+        <tr><td class="heard" lang="tr">Evde misiniz?</td><td>Are you home?</td></tr>
+        <tr><td class="heard" lang="tr">Ben kapıdayım.</td><td>I&#x27;m at the door.</td></tr>
+        <tr><td class="heard" lang="tr">Kapıya bırakayım mı?</td><td>Shall I leave it at the door?</td></tr>
+        <tr><td class="heard" lang="tr">Yok, gerekmiyor.</td><td>No, not needed.</td></tr>
+        <tr><td class="heard" lang="tr">Kolay gelsin!</td><td>May it come easy!</td></tr>
+      </tbody></table>
+    </div>
+
+    <div class="navrow">
+      <a href="../12/">← Track 12</a>
+      <a href="../14/">Track 14 →</a>
+    </div>
+    <footer>© Seoul Story Press · <em>Real Spoken Turkish for Adult Beginners</em> · G. W. Lee<br/>Lesson 13 · pp. 109–114 · <a class="back" style="margin:0" href="../">Audio Library</a></footer>
+  </div>
+
+  <script>
+    const player = document.getElementById('player');
+    const srcEl = document.getElementById('audio-src');
+    const btnSlow = document.getElementById('btn-slow');
+    const btnNormal = document.getElementById('btn-normal');
+    const cta = document.getElementById('play-cta');
+    let mode = 'slow';
+
+    function label() { return mode === 'slow' ? '0.8× Slow' : '1.0× Natural'; }
+    function updateCta() {
+      cta.textContent = player.paused ? '▶ Play Track 13 (' + label() + ')' : '❚❚ Pause (' + label() + ')';
+    }
+
+    function selectSpeed(next) {
+      const wasPlaying = !player.paused;
+      const t = player.currentTime || 0;
+      mode = next;
+      btnSlow.classList.toggle('active', next === 'slow');
+      btnNormal.classList.toggle('active', next === 'normal');
+      srcEl.src = next === 'slow' ? './lesson13-slow-0.8x.mp3' : './lesson13-normal.mp3';
+      player.load();
+      player.currentTime = t;
+      if (wasPlaying) player.play().catch(() => {});
+      updateCta();
+    }
+
+    function togglePlay() {
+      if (player.paused) { player.play().catch(() => {}); } else { player.pause(); }
+      updateCta();
+    }
+
+    player.addEventListener('play', updateCta);
+    player.addEventListener('pause', updateCta);
+    player.addEventListener('ended', updateCta);
+    updateCta();
+  </script>
+</body>
+</html>
